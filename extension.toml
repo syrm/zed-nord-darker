@@ -1,0 +1,7 @@
+id = "nord-darker"
+name = "Nord Darker"
+version = "0.0.1"
+schema_version = 1
+authors = ["srm"]
+description = "Nord Darker - Nord theme with a darker background"
+repository = "https://github.com/syrm/zed-nord-darker"
